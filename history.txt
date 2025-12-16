@@ -1,0 +1,36 @@
+ls
+ls -a
+cd .config/
+ls
+cd wezterm/
+nvim
+which nu
+cd ~/.config/
+zed wezterm/
+config nu
+$env.config.buffer_editor = "zed"
+config nu
+ls
+cd ~/.config/
+ls
+cd ../
+zed .zshrc
+starship
+brew install starship
+taproom
+ls
+nu
+brew
+curl --proto '=https' --tlsv1.2 -LsSf https://setup.atuin.sh | sh
+mkdir ~/.local/share/atuin/<\n>atuin init nu | save ~/.local/share/atuin/init.nu
+ls
+cd vendor/
+ls
+cd ../
+git pus
+git push
+gh repo create<\n>
+ls
+config nu 
+git inint
+git init

@@ -34,3 +34,80 @@ ls
 config nu 
 git inint
 git init
+git add .
+git commit -m "init"
+git remote add origin https://github.com/isfopo/nushell.git<\n>git branch -M main<\n>git push -u origin main
+git push
+git push --set-upstream origin main
+config nu 
+config nu
+cd .config/wezterm/
+ls
+git status
+git push
+git pull
+git status
+git add .
+git commit -m "adds nushell as default"
+git push
+croc
+cd ~
+ls
+cd Pictures/
+ls
+cd Wallpapers/
+ls
+cd ..
+croc `Desktop Wallpaper.jpg`
+yumi
+yuzi
+ls
+bat .
+bat `Scan 2.jpeg`
+cd ..
+cd Desktop/
+croc 20190207_215510.jpg
+cd ../
+fzf
+cd ..
+cd ../
+fzf
+cd System/Volumes/Data/Users/isaacpoole/Library/Fonts
+ls
+fzf vulf
+fzf
+cd ~
+nvim .zshrc
+nvim config.nu
+config nu
+brew uninstall starship
+cd /Users/isaacpoole/Library/Application Support/nushell/vendor/autoload/
+cd ../
+ls
+cd vendor/
+ls
+cd autoload/
+ls
+bat starship.nu
+ls
+rm starship.nu
+cd .config/
+ls
+ls -a
+rm starhip.toml
+rm -r starship/
+ls
+starship
+brew install jandedobbeleer/oh-my-posh/oh-my-posh
+oh-my-posh font install
+oh-my-posh init nu
+config nu
+ls
+mkdir oh-my-posh
+cd oh-my-posh/
+touch config.yml
+zed config.yml
+ls
+cd ../
+ls
+config nu

@@ -20,11 +20,10 @@
 $env.PATH = ($env.PATH | prepend '/usr/local/bin')
 $env.PATH = ($env.PATH | prepend '/opt/homebrew/bin')
 
-$env.config.buffer_editor = "zed"
+$env.config.buffer_editor = ["zed", "-n"]
 
 $env.config.show_banner = false
 
 source ~/.local/share/atuin/init.nu
 
-mkdir ($nu.data-dir | path join "vendor/autoload")
-starship init nu | save -f ($nu.data-dir | path join "vendor/autoload/starship.nu")
+oh-my-posh init nu --config "~/.config/oh-my-posh/config.yml"

@@ -34,3 +34,25 @@ ls
 config nu 
 git inint
 git init
+ls
+cd nushell/
+ls
+bat config.nu
+git pull
+config 
+config nu
+ls
+bat config.nu
+cd ..
+ls
+cd nushell/
+git pull
+git rm history.txt
+touch .gitignore
+vim .gitignore
+ls
+git rm history.txt
+git rm history.txt --cached
+ls
+pkg install lazygit
+lazygit

@@ -26,4 +26,4 @@ $env.config.show_banner = false
 
 source ~/.local/share/atuin/init.nu
 
-oh-my-posh init nu --config "~/.config/oh-my-posh/config.yml"
+oh-my-posh init nu --config "~/.config/oh-my-posh/config.toml"

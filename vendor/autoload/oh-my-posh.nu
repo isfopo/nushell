@@ -5,7 +5,7 @@ if ($env.config? | is-not-empty) {
 
 $env.POWERLINE_COMMAND = 'oh-my-posh'
 $env.PROMPT_INDICATOR = ""
-$env.POSH_SESSION_ID = "40841151-0b71-43f6-b8d9-e3a98a4224fe"
+$env.POSH_SESSION_ID = "c4531dd8-c84a-4004-ac64-8171f088048f"
 $env.POSH_SHELL = "nu"
 $env.POSH_SHELL_VERSION = (version | get version)
 
@@ -67,3 +67,4 @@ $env.PROMPT_COMMAND = {||
 
 $env.PROMPT_COMMAND_RIGHT = {|| _omp_get_prompt right }
 
+$env.TRANSIENT_PROMPT_COMMAND = {|| _omp_get_prompt transient }

@@ -17,13 +17,23 @@
 # options using:
 #     config nu --doc | nu-highlight | less -R
 
-$env.PATH = ($env.PATH | prepend '/usr/local/bin')
-$env.PATH = ($env.PATH | prepend '/opt/homebrew/bin')
-
-$env.config.buffer_editor = ["zed", "-n"]
+$env.config.buffer_editor = ["vim"]
 
 $env.config.show_banner = false
 
-source ~/.local/share/atuin/init.nu
+if $nu.os-info.name == "windows" {
+	$env.config.buffer_editor = ["edit"]
+	
+    oh-my-posh init nu --config "C:\\Users\\ipoole\\AppData\\Local\\oh-my-posh\\config.toml"
+} else {
+    print "Running on Linux or mac"
 
-oh-my-posh init nu --config "~/.config/oh-my-posh/config.toml"
+    $env.PATH = ($env.PATH | prepend '/usr/local/bin')
+    $env.PATH = ($env.PATH | prepend '/opt/homebrew/bin')
+
+    // source ~/.local/share/atuin/init.nu
+
+    oh-my-posh init nu --config "~/.config/oh-my-posh/config.toml"    
+}
+
+
